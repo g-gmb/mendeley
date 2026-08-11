@@ -91,7 +91,6 @@
         <text variable="container-title" suffix=". " form="short"/>
       </else>
     </choose>
-    <group/>
   </macro>
   <macro name="title">
     <group delimiter=" ">
